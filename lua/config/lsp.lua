@@ -1,3 +1,5 @@
+
+
 local installed_lsps = {
         "spring-boot-tools",
         "gopls",
@@ -22,7 +24,12 @@ local installed_lsps = {
         "marksman",
         "terraformls",
 }
-
+--
 for _, lsp in ipairs(installed_lsps) do
         vim.lsp.enable(lsp)
 end
+
+vim.diagnostic.config{ virtual_text=false,  virtual_lines = {
+        current_line =true
+}}
+vim.lsp.inlay_hint.enable(true)

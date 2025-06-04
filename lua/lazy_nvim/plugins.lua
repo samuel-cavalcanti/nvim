@@ -42,37 +42,39 @@ return {
         },
 
         "b0o/schemastore.nvim",
-        -- lsp servers
+        -- -- lsp servers
+        -- {
+        --         'VonHeikemen/lsp-zero.nvim',
+        --         branch = 'v4.x',
+        --         dependencies = {
+        --                 -- LSP Support
+        --
+        --         }
+        -- },
+
+        { 'neovim/nvim-lspconfig' },                             -- Required
+        { 'williamboman/mason.nvim' },                           -- Optional
+        { 'williamboman/mason-lspconfig.nvim' },                 -- Optional
         {
-                'VonHeikemen/lsp-zero.nvim',
-                branch = 'v4.x',
+                'hrsh7th/nvim-cmp',                              -- Autocompletion Required
                 dependencies = {
-                        -- LSP Support
-                        { 'neovim/nvim-lspconfig' },             -- Required
-                        { 'williamboman/mason.nvim' },           -- Optional
-                        { 'williamboman/mason-lspconfig.nvim' }, -- Optional
+                        { 'hrsh7th/cmp-nvim-lua' },
+                        { 'hrsh7th/cmp-nvim-lsp' },                 -- Required
+                        { 'hrsh7th/cmp-buffer' },                   -- Optional
+                        { 'hrsh7th/cmp-path' },                     -- Optional
+                        { 'hrsh7th/cmp-cmdline' },
+                        { 'f3fora/cmp-spell' },
+                        { 'petertriho/cmp-git'},
+                        { 'saadparwaiz1/cmp_luasnip' },                 -- Optional
+                        -- Snippets
                         {
-                                'hrsh7th/nvim-cmp',              -- Autocompletion Required
+                                'L3MON4D3/LuaSnip',                 -- Required
+                                version = "v2.*",
+                                build = 'make install_jsregexp',
                                 dependencies = {
-                                        { 'hrsh7th/cmp-nvim-lua' },
-                                        { 'hrsh7th/cmp-nvim-lsp' }, -- Required
-                                        { 'hrsh7th/cmp-buffer' },   -- Optional
-                                        { 'hrsh7th/cmp-path' },     -- Optional
-                                        { 'hrsh7th/cmp-cmdline' },
-                                        { 'f3fora/cmp-spell' },
-                                        { 'saadparwaiz1/cmp_luasnip' }, -- Optional
-                                        -- Snippets
-                                        {
-                                                'L3MON4D3/LuaSnip', -- Required
-                                                version = "v2.*",
-                                                build = 'make install_jsregexp',
-                                                dependencies = {
-                                                        { 'rafamadriz/friendly-snippets' }, -- Optional
-                                                }
-                                        },
+                                        { 'rafamadriz/friendly-snippets' },                 -- Optional
                                 }
                         },
-
                 }
         },
 

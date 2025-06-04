@@ -1,4 +1,4 @@
-local lsp_zero = require('lsp-zero')
+-- local lsp_zero = require('lsp-zero')
 local schemastore = require('schemastore')
 local lspconfig = require('lspconfig')
 
@@ -34,17 +34,17 @@ end
 require('mason').setup({})
 
 
-require('mason-lspconfig').setup({
-    ensure_installed = { 'rust_analyzer', 'lua_ls' },
-    handlers = {
-        lsp_zero.default_setup,
-        -- the rust-tools plugin is responsable for setup the rust server
-        -- see to rust-tools.lua
-        -- flutter tools plugin is responsable for setup the dart server
-        -- see the flutter.lua
-        rust_analyzer = lsp_zero.noop,
-        --dartls = lsp_zero.noop,
-        jsonls = jsonls_handler,
-        yamlls = yamlls_handler,
-    }
-})
+-- require('mason-lspconfig').setup({
+--     ensure_installed = { 'rust_analyzer', 'lua_ls' },
+--     handlers = {
+--         -- lsp_zero.default_setup,
+--         -- the rust-tools plugin is responsable for setup the rust server
+--         -- see to rust-tools.lua
+--         -- flutter tools plugin is responsable for setup the dart server
+--         -- see the flutter.lua
+--         -- rust_analyzer = lsp_zero.noop,
+--         --dartls = lsp_zero.noop,
+--         jsonls = jsonls_handler,
+--         yamlls = yamlls_handler,
+--     }
+-- })
