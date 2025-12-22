@@ -2,7 +2,7 @@
 
 ## dependências
 
-- nvim >= **0.10**
+- nvim >= **0.11**
 
 - node, npm
 - ripgrep

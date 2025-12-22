@@ -1,6 +1,6 @@
-
-require("config.set")
-require("config.remap")
+require("config.opts")
+require("config.keymaps")
+require("config.diagnostic")
+require("config.lsp")
 
 require("lazy_nvim")
-require("config.lsp")
