@@ -29,7 +29,12 @@ return
                                 ["https://raw.githubusercontent.com/ansible/ansible-lint/main/src/ansiblelint/schemas/ansible.json#/$defs/playbook"] =
                                 "*play*.{yml,yaml}",
                                 ["http://json.schemastore.org/prettierrc"] = ".prettierrc.{yml,yaml}",
+                                -- Kubernetes
                                 ["http://json.schemastore.org/kustomization"] = "kustomization.{yml,yaml}",
+                                -- openshift
+                                ["https://raw.githubusercontent.com/garethr/openshift-json-schema/refs/heads/master/v4.1.0/all.json"] =
+                                "*-edit-*.{yml,yaml}",
+
                                 ["http://json.schemastore.org/chart"] = "Chart.{yml,yaml}",
                                 ["https://json.schemastore.org/dependabot-v2"] = ".github/dependabot.{yml,yaml}",
                                 ["https://gitlab.com/gitlab-org/gitlab/-/raw/master/app/assets/javascripts/editor/schema/ci.json"] =
